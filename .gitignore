@@ -1,0 +1,26 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.cache/
+
+# Environments
+.venv/
+venv/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+
+# PyInstaller output (the .spec file itself IS committed)
+build/
+dist/
+
+# Scores of this machine
+highscores.json
+*.json.tmp
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

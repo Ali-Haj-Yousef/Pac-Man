@@ -1,0 +1,52 @@
+# Pac-Man configuration.
+# Lines starting with # (or //) are comments. Every key is optional:
+# missing keys use the default shown here, invalid values are replaced
+# by a safe value with a warning, and unknown keys are ignored.
+{
+    # File where the top 10 scores are saved.
+    "highscore_filename": "highscores.json",
+
+    # Seed of the first level's maze (positive integer).
+    # Later levels always use a random maze.
+    "seed": 42,
+
+    # Lives at the start of a game (1 to 9).
+    "lives": 3,
+
+    # Seconds per level (10 to 600). Running out of time costs a life.
+    "level_max_time": 90,
+
+    # Pacgums per level (0 to 2000). 0 = one in every corridor cell.
+    "pacgum": 0,
+
+    # Points (0 to 100000).
+    "points_per_pacgum": 10,
+    "points_per_super_pacgum": 50,
+    "points_per_ghost": 200,
+
+    # Speeds in cells per second (1 to 20).
+    "player_speed": 4.0,
+    "ghost_speed": 2.5,
+
+    # Seconds the ghosts stay edible after a super-pacgum (1 to 60).
+    "frightened_time": 7.0,
+
+    # Seconds before an eaten ghost comes back to its corner (1 to 60).
+    "ghost_respawn_delay": 5.0,
+
+    # Maze size of each level, in cells. At least 10 levels; if fewer
+    # are given, the last one is repeated. Width 14 to 50, height 10 to 40
+    # (below 14x10 the maze generator cannot draw the "42").
+    "levels": [
+        {"width": 20, "height": 15},
+        {"width": 21, "height": 15},
+        {"width": 22, "height": 16},
+        {"width": 23, "height": 16},
+        {"width": 24, "height": 17},
+        {"width": 25, "height": 17},
+        {"width": 26, "height": 18},
+        {"width": 27, "height": 18},
+        {"width": 28, "height": 19},
+        {"width": 29, "height": 19}
+    ]
+}

@@ -1,0 +1,12 @@
+[flake8]
+# flake8 does not read pyproject.toml, so its config lives here.
+exclude =
+    .git,
+    .venv,
+    venv,
+    __pycache__,
+    .mypy_cache,
+    .pytest_cache,
+    build,
+    dist,
+    vendor

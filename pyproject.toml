@@ -1,0 +1,47 @@
+[project]
+name = "pac-man"
+version = "0.1.0"
+description = "A Pac-Man clone built for the 42 curriculum."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pygame>=2.5",
+    "mazegenerator",
+]
+
+[dependency-groups]
+dev = [
+    "flake8>=7.0",
+    "mypy>=1.10",
+    "pytest>=8.0",
+    "pyinstaller>=6.0",
+]
+
+[tool.uv]
+# This is an application, not a library: don't build/install it as a package.
+package = false
+
+[tool.uv.sources]
+# Assigned A-Maze-ing package, used as-is (never modified).
+mazegenerator = { path = "vendor/mazegenerator-2.1.0-py3-none-any.whl" }
+
+[tool.mypy]
+python_version = "3.10"
+exclude = [
+    '^\.venv/',
+    '^venv/',
+    '^build/',
+    '^dist/',
+    '^vendor/',
+]
+
+# The maze package ships no type information (no py.typed marker).
+# This keeps `make lint-strict` working; `make lint` already passes
+# --ignore-missing-imports.
+[[tool.mypy.overrides]]
+module = ["mazegenerator", "mazegenerator.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

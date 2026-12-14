@@ -1,0 +1,34 @@
+PAC-MAN
+=======
+
+START
+  Double-click "pac-man" (Linux/macOS: ./pac-man in a terminal).
+  Custom config:  ./pac-man path/to/config.json
+
+GOAL
+  Eat every dot to clear a level. Clear all 10 levels to win.
+  Big dots in the corners make the ghosts edible for a short time.
+  Touching a ghost, or running out of time, costs a life.
+
+CONTROLS
+  Arrows or WASD   move
+  P or Esc         pause / resume
+  M                music on / off
+  Enter            select, save your name
+  Backspace        delete a letter of your name
+
+CHEAT MODE (press C during a game; C again turns everything off)
+  I  invincible          F  freeze ghosts       B  speed boost
+  N  next level          L  extra life          T  30 more seconds
+  K  lose a life
+
+OPTIONS / CONFIGURATION
+  Edit config.json next to the game, then restart it.
+  Every setting is explained inside the file. Invalid values are
+  replaced by safe ones.
+
+HIGHSCORES
+  Top 10, kept in your user folder:
+    Linux    ~/.local/share/pac-man/
+    Windows  %APPDATA%\pac-man\
+    macOS    ~/Library/Application Support/pac-man/
