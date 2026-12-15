@@ -10,21 +10,23 @@
 
 | Item | Planned | What happened |
 |---|---|---|
-| M1 playable level | track A | done |
-| M2 full game loop | tracks A + B | done (without ghosts at first) |
+| Two parallel tracks | A (engine) and B (shell) at the same time | done one after the other (see [team.md](team.md)) |
+| M1 playable level | track A | done by ahaj-you |
+| M2 full game loop | tracks A + B | done by ahaj-you (without ghosts at first) |
 | Renderer | tile grid | rewritten as thin walls after seeing the target look |
-| Ghosts, cheats | teammate | done later, with AI assistance |
-| Packaging | to be shared | Linux build done; itch.io upload still open |
-| Documents | to be shared | first version written; to be reviewed |
-
-Dates: TO FILL IN from `git log`.
+| Ghosts, cheats | teammate | done by nel-majz, on the agreed interface |
+| Packaging | to be shared | script by nel-majz; Linux build checked |
+| itch.io upload | to be shared | done together; download tested |
+| Documents | to be shared | written by nel-majz |
 
 ## Board
 
 | To do | Doing | Done |
 |---|---|---|
-| Upload to itch.io, add the link | Review of ghosts and cheats by both | Maze integration |
-| Test on a school machine | Defense preparation | Movement, scoring, timer |
-| Fill in logins and dates | | Config, highscores, screens |
+| | | Maze integration |
+| | | Movement, scoring, timer |
+| | | Config, highscores, screens |
 | | | Ghosts, cheat mode |
 | | | Packaging script |
+| | | itch.io upload and download test |
+| | | Documents |

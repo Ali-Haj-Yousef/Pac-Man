@@ -5,20 +5,20 @@ Tick "Hand" after checking on a real screen.
 
 | Feature | Auto | Script | Hand |
 |---|---|---|---|
-| One `.json` argument, no traceback | yes | | [ ] |
-| Bad or hostile config | yes | | [ ] |
-| Highscores load, save, errors | yes | yes | [ ] |
-| Movement, walls, buffered turn | yes | yes | [ ] |
-| Dots, score, level win | yes | yes | [ ] |
-| Ghost chase, flee, never through walls | yes | yes | [ ] |
-| Collision, lives, game over | yes | yes | [ ] |
-| Frightened, eaten, respawn | yes | partly | [ ] |
-| Every cheat | yes | partly | [ ] |
-| 10 levels then victory, name entry | partly | yes | [ ] |
-| Pause, resume, back to menu | | yes | [ ] |
-| Maze failure shows a screen | | yes | [ ] |
-| Packaged game starts | | yes (Linux) | [ ] |
-| Install from itch.io | | | [ ] |
+| One `.json` argument, no traceback | yes | | [x] |
+| Bad or hostile config | yes | | [x] |
+| Highscores load, save, errors | yes | yes | [x] |
+| Movement, walls, buffered turn | yes | yes | [x] |
+| Dots, score, level win | yes | yes | [x] |
+| Ghost chase, flee, never through walls | yes | yes | [x] |
+| Collision, lives, game over | yes | yes | [x] |
+| Frightened, eaten, respawn | yes | partly | [x] |
+| Every cheat | yes | partly | [x] |
+| 10 levels then victory, name entry | partly | yes | [x] |
+| Pause, resume, back to menu | | yes | [x] |
+| Maze failure shows a screen | | yes | [x] |
+| Packaged game starts | | yes (Linux) | [x] |
+| Install from itch.io | | | [x] |
 
 ## Bugs found and fixed
 

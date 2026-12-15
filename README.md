@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by ahaj-you, TEAMMATE_LOGIN.*
+*This project has been created as part of the 42 curriculum by ahaj-you, nel-majz.*
 
 # Pac-Man
 
@@ -36,7 +36,6 @@ one argument, a `.json` file.
 |---|---|
 | Arrows / WASD | move (a turn pressed early is remembered) |
 | P / Esc | pause, resume |
-| M | music on / off |
 | Enter / Backspace | select / delete a letter of your name |
 | C | cheat mode on/off |
 
@@ -144,14 +143,6 @@ stay); the name entry is always offered.
 
 Details for each algorithm: [docs/walkthrough.md](docs/walkthrough.md).
 
-### Music
-
-MLX has no sound, so no `pygame.mixer`. `pacman/audio.py` writes our own
-tune to a temporary WAV file with the standard library and plays it with
-the system's player (`winsound` on Windows; `afplay`, `paplay`,
-`pw-play`, `aplay` or `ffplay` elsewhere). Without one, the game runs
-silently after a message.
-
 ### Packaging
 
 `pac-man.spec` (PyInstaller) builds the game folder with `config.json`
@@ -162,7 +153,8 @@ To publish: create an itch.io project, set it to restricted or draft,
 upload `dist/pac-man-<system>.zip` (or `butler push dist/pac-man
 <user>/pac-man:linux`) and mark the platform.
 
-**itch.io page:** TO BE ADDED after the upload.
+**itch.io page:** https://ali-haj-yousef.itch.io/pac-man (restricted:
+unlisted, reachable with this link).
 
 ## General Software Architecture
 
@@ -179,7 +171,6 @@ pacman/               game logic, never imports pygame
   config.py           load and validate the config
   highscore.py        HighscoreTable
   paths.py            file locations (sources or packaged)
-  audio.py            background music
 pacman/render/        everything that uses pygame
   app.py              window, main loop, scene changes
   keys.py             key -> Action
@@ -201,9 +192,18 @@ A scene asks for another screen by setting `self.next`; only
 
 ## Project Management
 
-Two parallel tracks (engine, and shell: config, highscores, screens,
-packaging, docs) with two milestones: one playable level, then the full
-game loop. See [docs/project_management/](docs/project_management/).
+The plan was two parallel tracks (engine, and shell: config, highscores,
+screens) joined at two milestones: one playable level, then the full game
+loop. In practice the parts were built one after the other:
+
+| Member | Parts |
+|---|---|
+| nel-majz | planning and tooling, maze integration and drawing, Pac-Man movement and rules, timer and levels, config file, highscores, every screen (menus, HUD, pause, name entry) |
+| ahaj-you | ghosts and their behaviours, collisions and frightened mode, cheat mode, robustness fixes, packaging, README and project-management documents |
+| Both | interfaces agreed before each part, itch.io upload, review of each other's code |
+
+Details, the plan against what happened, decisions, risks and the test
+plan are in [docs/project_management/](docs/project_management/).
 
 ## Resources
 
